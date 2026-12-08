@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keisy Diaz Amaro</title>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            accent: '#4a1d34', // Subtle nod to resume header tone while keeping clean white minimalism
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-neutral-800 font-sans antialiased selection:bg-neutral-200 selection:text-neutral-900">
+
+  <!-- Simple Sticky Top Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-neutral-100">
+    <nav class="max-w-3xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4" aria-label="Primary Navigation">
+      <a href="#about" class="text-base font-semibold tracking-tight text-neutral-900 hover:text-neutral-600 transition-colors">
+        Keisy Diaz Amaro
+      </a>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="menu-toggle"
+        type="button"
+        class="md:hidden p-2 rounded-lg text-neutral-600 hover:text-neutral-900 hover:bg-neutral-100 focus:outline-none"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <!-- Navigation Links -->
+      <ul
+        id="nav-links"
+        class="hidden md:flex flex-col md:flex-row w-full md:w-auto gap-3 md:gap-6 text-sm font-medium text-neutral-600 pt-2 md:pt-0"
+      >
+        <li><a href="#about" class="block py-1 hover:text-neutral-900 transition-colors">About</a></li>
+        <li><a href="#experience" class="block py-1 hover:text-neutral-900 transition-colors">Experience</a></li>
+        <li><a href="#projects" class="block py-1 hover:text-neutral-900 transition-colors">Projects</a></li>
+        <li><a href="#skills" class="block py-1 hover:text-neutral-900 transition-colors">Skills</a></li>
+        <li><a href="#education" class="block py-1 hover:text-neutral-900 transition-colors">Education</a></li>
+        <li><a href="#interests" class="block py-1 hover:text-neutral-900 transition-colors">Interests</a></li>
+        <li><a href="#contact" class="block py-1 hover:text-neutral-900 transition-colors">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="max-w-3xl mx-auto px-6 py-12 sm:py-16 space-y-16">
+
+    <!-- About / Hero Section -->
+    <section id="about" class="scroll-mt-24 flex flex-col sm:flex-row items-center sm:items-start gap-8">
+      <!-- Profile Photo using required src="photo.jpg" -->
+      <div class="shrink-0">
+        <img
+          src="photo.jpg"
+          alt="Keisy Diaz Amaro"
+          onerror="this.onerror=null; this.src='https://placehold.co/320x320/f5f5f5/262626?text=Keisy+Diaz+Amaro';"
+          class="w-36 h-36 sm:w-40 sm:h-40 rounded-full object-cover object-[center_45%] scale-125 border border-neutral-200 shadow-sm"
+        />
+      </div>
+
+      <!-- Bio & Overview -->
+      <div class="text-center sm:text-left space-y-3">
+        <div>
+          <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900">
+            Keisy Diaz Amaro
+          </h1>
+          <p class="text-base sm:text-lg font-medium text-neutral-600 mt-1">
+            Business Administration
+          </p>
+        </div>
+
+        <p class="text-neutral-700 leading-relaxed text-base pt-2">
+          Incoming Business Administration student at the University of Massachusetts Lowell and dedicated baseball player. Bilingual in English and Spanish, I bring strong communication, organization, and time management skills from my work as a preschool teacher assistant and assistant baseball coach, and I am eager to learn and grow.
+        </p>
+      </div>
+    </section>
+
+    <hr class="border-neutral-100" />
+
+    <!-- Experience Section -->
+    <section id="experience" class="scroll-mt-24 space-y-6">
+      <h2 class="text-xl font-semibold tracking-tight text-neutral-900">
+        Experience
+      </h2>
+
+      <div class="space-y-8">
+        <!-- Role 1 -->
+        <article class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <h3 class="text-base font-semibold text-neutral-900">
+              Assistant Baseball Coach
+            </h3>
+            <span class="text-sm text-neutral-500">
+              2025 – 2026
+            </span>
+          </div>
+          <p class="text-sm font-medium text-neutral-700">
+            Mercedes Baseball Academy
+          </p>
+          <p class="text-sm sm:text-base text-neutral-600 leading-relaxed">
+            Assisted my coach during games by managing GameChanger, tracking stats, and coaching the bases. I supported players during games while coaching and maintaining team organization.
+          </p>
+        </article>
+
+        <!-- Role 2 -->
+        <article class="space-y-2">
+          <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+            <h3 class="text-base font-semibold text-neutral-900">
+              Preschool Teacher Assistant
+            </h3>
+            <span class="text-sm text-neutral-500">
+              2022 – 2026
+            </span>
+          </div>
+          <p class="text-sm font-medium text-neutral-700">
+            Cuvilly Arts &amp; Earth Center
+          </p>
+          <p class="text-sm sm:text-base text-neutral-600 leading-relaxed">
+            Assisted teachers with classroom activities, supervised children, and helped maintain an organized and positive learning environment. Supported students while serving as a positive male role model and building a supportive environment.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <hr class="border-neutral-100" />
+
+    <!-- Projects Section (Kept factual without inventing projects not listed on resume) -->
+    <section id="projects" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-neutral-900">
+        Projects
+      </h2>
+      <p class="text-sm sm:text-base text-neutral-600 leading-relaxed">
+        No additional projects are currently listed.
+      </p>
+    </section>
+
+    <hr class="border-neutral-100" />
+
+    <!-- Skills & Languages Section -->
+    <section id="skills" class="scroll-mt-24 space-y-6">
+      <h2 class="text-xl font-semibold tracking-tight text-neutral-900">
+        Skills &amp; Languages
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <!-- Core Skills -->
+        <div class="space-y-3">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-neutral-500">
+            Skills
+          </h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1.5 text-sm bg-neutral-100 text-neutral-800 rounded-lg font-medium">
+              Data Entry
+            </span>
+            <span class="px-3 py-1.5 text-sm bg-neutral-100 text-neutral-800 rounded-lg font-medium">
+              Time Management
+            </span>
+            <span class="px-3 py-1.5 text-sm bg-neutral-100 text-neutral-800 rounded-lg font-medium">
+              Organization
+            </span>
+            <span class="px-3 py-1.5 text-sm bg-neutral-100 text-neutral-800 rounded-lg font-medium">
+              Accountable
+            </span>
+            <span class="px-3 py-1.5 text-sm bg-neutral-100 text-neutral-800 rounded-lg font-medium">
+              Bilingual
+            </span>
+          </div>
+        </div>
+
+        <!-- Languages -->
+        <div class="space-y-3">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-neutral-500">
+            Languages
+          </h3>
+          <ul class="space-y-1.5 text-sm sm:text-base text-neutral-700">
+            <li><span class="font-medium text-neutral-900">English:</span> Fluent</li>
+            <li><span class="font-medium text-neutral-900">Spanish:</span> Fluent</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-neutral-100" />
+
+    <!-- Education Section -->
+    <section id="education" class="scroll-mt-24 space-y-6">
+      <h2 class="text-xl font-semibold tracking-tight text-neutral-900">
+        Education
+      </h2>
+
+      <div class="space-y-6">
+        <!-- University -->
+        <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+          <div>
+            <h3 class="text-base font-semibold text-neutral-900">
+              University of Massachusetts Lowell
+            </h3>
+            <p class="text-sm text-neutral-600">
+              Business Administration
+            </p>
+          </div>
+          <span class="text-sm text-neutral-500">
+            2026 – 2030
+          </span>
+        </div>
+
+        <!-- High School -->
+        <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+          <div>
+            <h3 class="text-base font-semibold text-neutral-900">
+              Notre Dame Cristo Rey High School
+            </h3>
+          </div>
+          <span class="text-sm text-neutral-500">
+            2022 – 2026
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <hr class="border-neutral-100" />
+
+    <!-- Interests & Hobbies Section -->
+    <section id="interests" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-neutral-900">
+        Interests &amp; Hobbies
+      </h2>
+
+      <div class="flex flex-wrap gap-2.5">
+        <span class="px-3.5 py-1.5 text-sm border border-neutral-200 text-neutral-700 rounded-lg">
+          Playing baseball
+        </span>
+        <span class="px-3.5 py-1.5 text-sm border border-neutral-200 text-neutral-700 rounded-lg">
+          Going to the gym
+        </span>
+        <span class="px-3.5 py-1.5 text-sm border border-neutral-200 text-neutral-700 rounded-lg">
+          Going on nature walks
+        </span>
+      </div>
+    </section>
+
+    <hr class="border-neutral-100" />
+
+    <!-- Contact Section (No phone number, no street address, no resume link) -->
+    <section id="contact" class="scroll-mt-24 space-y-4">
+      <h2 class="text-xl font-semibold tracking-tight text-neutral-900">
+        Contact
+      </h2>
+
+      <div class="space-y-3 text-sm sm:text-base text-neutral-700">
+        <div class="flex flex-wrap items-center gap-3">
+          <p>
+            <span class="font-medium text-neutral-900">Email:</span>
+            <a
+              href="mailto:Keisy_Diazamaro@student.uml.edu"
+              class="underline underline-offset-4 decoration-neutral-300 hover:decoration-neutral-900 text-neutral-900 transition-colors"
+            >
+              Keisy_Diazamaro@student.uml.edu
+            </a>
+          </p>
+          <button
+            id="copy-email-btn"
+            type="button"
+            class="px-3 py-1 text-xs font-medium bg-neutral-100 hover:bg-neutral-200 text-neutral-800 rounded-md transition-colors"
+          >
+            Copy email
+          </button>
+          <span id="copy-feedback" class="text-xs text-emerald-700 hidden" role="status">
+            Copied to clipboard
+          </span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="max-w-3xl mx-auto px-6 py-8 border-t border-neutral-100 text-xs text-neutral-400 flex flex-col sm:flex-row items-center justify-between gap-2">
+    <p>&copy; <span id="current-year"></span> Keisy Diaz Amaro</p>
+  </footer>
+
+  <!-- Interactive Scripts for Mobile Menu and Email Copy -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Set current year in footer
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Mobile navigation toggle
+      const menuToggle = document.getElementById('menu-toggle');
+      const navLinks = document.getElementById('nav-links');
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener('click', () => {
+          const isHidden = navLinks.classList.contains('hidden');
+          navLinks.classList.toggle('hidden');
+          menuToggle.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        // Close mobile menu when a link is clicked
+        navLinks.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            if (window.innerWidth < 768) {
+              navLinks.classList.add('hidden');
+              menuToggle.setAttribute('aria-expanded', 'false');
+            }
+          });
+        });
+      }
+
+      // Copy email utility using execCommand fallback for broad compatibility
+      const copyBtn = document.getElementById('copy-email-btn');
+      const copyFeedback = document.getElementById('copy-feedback');
+      const emailText = 'Keisy_Diazamaro@student.uml.edu';
+
+      if (copyBtn && copyFeedback) {
+        copyBtn.addEventListener('click', () => {
+          try {
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            copyFeedback.classList.remove('hidden');
+            setTimeout(() => {
+              copyFeedback.classList.add('hidden');
+            }, 2500);
+          } catch (err) {
+            console.error('Failed to copy email:', err);
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
